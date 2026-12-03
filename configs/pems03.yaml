@@ -1,0 +1,4 @@
+extends: defaults.yaml
+dataset: PEMS03
+expected_shape: [26208, 358, 1]
+sampling_minutes: 5

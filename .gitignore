@@ -1,31 +1,16 @@
-﻿# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
-.ipynb_checkpoints/
+.pytest_cache/
 .venv/
 venv/
-env/
-
-# experiment outputs
+build/
+dist/
+*.egg-info/
+data/raw/
+data/prepared/
 outputs/
-output/
-logs/
-*.log
-runs/
 checkpoints/
-*.pth
 *.pt
-*.ckpt
-results/
-*.csv
-*.pkl
-*.h5
-*.npz
-
-# editor / OS
-.vscode/
-.idea/
+*.pth
 .DS_Store
-Thumbs.db
-~$*
+.workbuddy

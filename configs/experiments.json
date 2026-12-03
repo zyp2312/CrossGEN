@@ -1,0 +1,21 @@
+{
+  "model_seeds": [0, 10, 20, 30, 40],
+  "experiments": [
+    {"source": "CA06", "target": "PEMS03"},
+    {"source": "PEMS04", "target": "PEMS03"},
+    {"source": "PEMS08", "target": "PEMS03"},
+    {"source": "CA06", "target": "PEMS04"},
+    {"source": "PEMS03", "target": "PEMS04"},
+    {"source": "PEMS08", "target": "PEMS04"},
+    {"source": "CA06", "target": "PEMS08"},
+    {"source": "PEMS03", "target": "PEMS08"},
+    {"source": "PEMS04", "target": "PEMS08"},
+    {"source": "CA06", "target": "CA03"},
+    {"source": "PEMS04", "target": "CA03"},
+    {"source": "CA03", "target": "CA06"},
+    {"source": "PEMS03", "target": "CA06"},
+    {"source": "PEMS04", "target": "CA06"},
+    {"source": "Chengdu", "target": "Shenzhen"},
+    {"source": "Shenzhen", "target": "Chengdu"}
+  ]
+}

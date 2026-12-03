@@ -1,0 +1,4 @@
+extends: defaults.yaml
+dataset: CA06
+expected_shape: [25920, 456, 1]
+sampling_minutes: 5

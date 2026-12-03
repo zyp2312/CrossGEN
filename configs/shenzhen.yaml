@@ -1,0 +1,4 @@
+extends: defaults.yaml
+dataset: Shenzhen
+expected_shape: [17280, 627, 1]
+sampling_minutes: 10
